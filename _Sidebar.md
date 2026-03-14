@@ -18,9 +18,9 @@
 <summary><a href="Chapter-1">Chapter 1</a></summary>
 <div markdown="1">
 
-- [디자인 패턴과 프로그래밍 패러다임](Chapter-1)
+- [디자인 패턴과 프로그래밍 패러다임]
 - [발표 자료](Chapter-1-Presentation)
-- [질문 및 답변](Chapter-1#질문-및-답변)
+- [질문 및 답변]
 
 </div>
 </details>
@@ -29,9 +29,9 @@
 <summary><a href="Chapter-2">Chapter 2</a></summary>
 <div markdown="1">
 
-- [네트워크](Chapter-2)
+- [네트워크]
 - [발표 자료](Chapter-2-Presentation)
-- [질문 및 답변](Chapter-2#질문-및-답변)
+- [질문 및 답변]
 
 </div>
 </details>
