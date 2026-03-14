@@ -3,8 +3,8 @@
 <summary><a href="Home">Home</a></summary>
 <div markdown="1">
 
-- [사용 교재](Home#사용-교재)
-- [챕터별 학습 내용](Home#챕터별-학습-내용)
+- [사용 교재]
+- [챕터별 학습 내용]
   - [Chapter 1. 디자인 패턴과 프로그래밍 패러다임](Home#chapter-1-디자인-패턴과-프로그래밍-패러다임)
   - [Chapter 2. 네트워크](Home#chapter-2-네트워크)
   - [Chapter 3. 운영체제](Home#chapter-3-운영체제)
