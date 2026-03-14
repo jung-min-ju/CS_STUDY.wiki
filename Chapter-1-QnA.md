@@ -1,5 +1,3 @@
-# Chapter 1 Q&A
-
 ## 질문 및 답변
 
 <details>
