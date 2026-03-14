@@ -24,6 +24,8 @@
 
 컴퓨터 시스템 구성
 
+<img width="868" height="549" alt="image" src="https://github.com/user-attachments/assets/bc4537a4-5daf-4ea0-9089-0f3680aa7fda" />
+
 - **CPU** : 명령어 실행과 연산 수행 장치  
 - **메모리** : 프로그램과 데이터를 저장하는 공간  
 - **운영체제** : 시스템 자원 관리 소프트웨어  
@@ -90,6 +92,8 @@
 
 ## 3.1.4 유저 모드와 커널 모드
 
+<img width="573" height="278" alt="image" src="https://github.com/user-attachments/assets/82594de8-dfa4-469b-a15d-0f7c1832b5c6" />
+
 ### User Mode
 
 - 일반 프로그램 실행 모드  
@@ -122,6 +126,8 @@ CPU 모드 구분
 # 3.2 메모리
 
 ## 3.2.1 메모리 계층 구조
+<img width="562" height="412" alt="image" src="https://github.com/user-attachments/assets/311c6fe6-40bc-475e-b953-7d71bf28e5f6" />
+
 
 메모리 계층
 
@@ -185,6 +191,9 @@ CPU 모드 구분
 
 ## 3.2.5 스와핑
 
+<img width="862" height="331" alt="image" src="https://github.com/user-attachments/assets/f5ed80c2-b719-4ea1-b962-19c27652338e" />
+
+
 - **Swapping** : 사용하지 않는 메모리를 디스크로 이동
 
 목적
@@ -209,6 +218,9 @@ CPU 모드 구분
 ---
 
 # 3.3 프로세스와 스레드
+
+<img width="859" height="367" alt="image" src="https://github.com/user-attachments/assets/5d392eaa-9084-4d38-84ef-0f80891ea167" />
+
 
 ## 3.3.1 프로세스
 
@@ -236,6 +248,9 @@ CPU 모드 구분
 ## 3.3.3 PCB
 
 - **PCB (Process Control Block)** : 프로세스 관리 정보 저장 구조
+
+<img width="871" height="623" alt="image" src="https://github.com/user-attachments/assets/3e63c449-5657-41d9-9044-d91180883d20" />
+
 
 포함 정보
 
