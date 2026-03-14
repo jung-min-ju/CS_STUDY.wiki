@@ -3,13 +3,13 @@
 <details open>
 <summary><a href="Home">Home</a></summary>
 
-- [사용 교재](Home#사용-교재)
-- [챕터별 학습 내용](Home#챕터별-학습-내용)
-  - [Chapter 1. 디자인 패턴과 프로그래밍 패러다임](Home#chapter-1-디자인-패턴과-프로그래밍-패러다임)
-  - [Chapter 2. 네트워크](Home#chapter-2-네트워크)
-  - [Chapter 3. 운영체제](Home#chapter-3-운영체제)
-  - [Chapter 4. 데이터베이스](Home#chapter-4-데이터베이스)
-  - [Chapter 5. 자료구조](Home#chapter-5-자료구조)
+- 사용 교재
+- 챕터별 학습 내용
+  - Chapter 1. 디자인 패턴과 프로그래밍 패러다임
+  - Chapter 2. 네트워크
+  - Chapter 3. 운영체제
+  - Chapter 4. 데이터베이스
+  - Chapter 5. 자료구조
 
 </details>
 
@@ -18,7 +18,7 @@
 <details open>
 <summary><a href="Chapter-1">Chapter 1</a></summary>
 
-- [디자인 패턴과 프로그래밍 패러다임](Chapter-1)
+- 디자인 패턴과 프로그래밍 패러다임
 - [발표 자료](Chapter-1-Presentation)
 - [질문 및 답변](Chapter-1#질문-및-답변)
 
@@ -27,7 +27,7 @@
 <details open>
 <summary><a href="Chapter-2">Chapter 2</a></summary>
 
-- [네트워크](Chapter-2)
+- 네트워크
 - [발표 자료](Chapter-2-Presentation)
 - [질문 및 답변](Chapter-2#질문-및-답변)
 
@@ -36,7 +36,7 @@
 <details open>
 <summary><a href="Chapter-3">Chapter 3</a></summary>
 
-- [운영체제](Chapter-3)
+- 운영체제
 - [발표 자료](Chapter-3-Presentation)
 - [질문 및 답변](Chapter-3#질문-및-답변)
 
@@ -45,7 +45,7 @@
 <details open>
 <summary><a href="Chapter-4">Chapter 4</a></summary>
 
-- [데이터베이스](Chapter-4)
+- 데이터베이스
 - [발표 자료](Chapter-4-Presentation)
 - [질문 및 답변](Chapter-4#질문-및-답변)
 
@@ -54,7 +54,7 @@
 <details open>
 <summary><a href="Chapter-5">Chapter 5</a></summary>
 
-- [자료구조](Chapter-5)
+- 자료구조
 - [발표 자료](Chapter-5-Presentation)
 - [질문 및 답변](Chapter-5#질문-및-답변)
 
