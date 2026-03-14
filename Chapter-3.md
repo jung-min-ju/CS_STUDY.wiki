@@ -5,7 +5,7 @@
 
 ## 발표 자료
 
-- [발표 자료 보기](Chapter-3/Chapter-3-Presentation)
+- [발표 자료 보기](Chapter-3-Presentation)
 
 ---
 ## 질문 및 답변
