@@ -18,9 +18,9 @@
 <summary><a href="Chapter-1">Chapter 1</a></summary>
 <div markdown="1">
 
-- [디자인 패턴과 프로그래밍 패러다임]
-- [발표 자료](Chapter-1-Presentation)
-- [질문 및 답변]
+- 디자인 패턴과 프로그래밍 패러다임
+- 발표 자료(Chapter-1-Presentation)
+- 질문 및 답변
 
 </div>
 </details>
@@ -29,9 +29,9 @@
 <summary><a href="Chapter-2">Chapter 2</a></summary>
 <div markdown="1">
 
-- [네트워크]
-- [발표 자료](Chapter-2-Presentation)
-- [질문 및 답변]
+- 네트워크
+- 발표 자료(Chapter-2-Presentation)
+-[질문 및 답변
 
 </div>
 </details>
@@ -40,9 +40,9 @@
 <summary><a href="Chapter-3">Chapter 3</a></summary>
 <div markdown="1">
 
-- [운영체제](Chapter-3)
-- [발표 자료](Chapter-3-Presentation)
-- [질문 및 답변](Chapter-3#질문-및-답변)
+- 운영체제
+- 발표 자료(Chapter-3-Presentation)
+- 질문 및 답변
 
 </div>
 </details>
@@ -51,9 +51,9 @@
 <summary><a href="Chapter-4">Chapter 4</a></summary>
 <div markdown="1">
 
-- [데이터베이스](Chapter-4)
-- [발표 자료](Chapter-4-Presentation)
-- [질문 및 답변](Chapter-4#질문-및-답변)
+- 데이터베이스
+- 발표 자료(Chapter-4-Presentation)
+- 질문 및 답변
 
 </div>
 </details>
@@ -62,9 +62,9 @@
 <summary><a href="Chapter-5">Chapter 5</a></summary>
 <div markdown="1">
 
-- [자료구조](Chapter-5)
-- [발표 자료](Chapter-5-Presentation)
-- [질문 및 답변](Chapter-5#질문-및-답변)
+- 자료구조
+- 발표 자료(Chapter-5-Presentation)
+- 질문 및 답변
 
 </div>
 </details>
