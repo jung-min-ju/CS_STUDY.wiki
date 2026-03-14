@@ -20,7 +20,7 @@
 
 - 디자인 패턴과 프로그래밍 패러다임
 - [발표 자료](Chapter-1-Presentation)
-- [질문 및 답변](Chapter-1#질문-및-답변)
+- 질문 및 답변
 
 </details>
 
@@ -29,7 +29,7 @@
 
 - 네트워크
 - [발표 자료](Chapter-2-Presentation)
-- [질문 및 답변](Chapter-2#질문-및-답변)
+- 질문 및 답변
 
 </details>
 
@@ -38,7 +38,7 @@
 
 - 운영체제
 - [발표 자료](Chapter-3-Presentation)
-- [질문 및 답변](Chapter-3#질문-및-답변)
+- 질문 및 답변
 
 </details>
 
@@ -47,7 +47,7 @@
 
 - 데이터베이스
 - [발표 자료](Chapter-4-Presentation)
-- [질문 및 답변](Chapter-4#질문-및-답변)
+- 질문 및 답변
 
 </details>
 
@@ -56,6 +56,6 @@
 
 - 자료구조
 - [발표 자료](Chapter-5-Presentation)
-- [질문 및 답변](Chapter-5#질문-및-답변)
+- 질문 및 답변
 
 </details>
