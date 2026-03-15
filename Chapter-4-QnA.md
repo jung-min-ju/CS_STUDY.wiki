@@ -1,3 +1,7 @@
+### 참고용 cs 질문 모음집
+https://hoons-dev.tistory.com/93
+
+
 ### 민주 질문 모음
 
 <details>
