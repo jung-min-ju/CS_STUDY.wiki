@@ -6,9 +6,13 @@ https://hoons-dev.tistory.com/95
 ### 민주 질문 모음
 
 <details>
-  <summary>질문 내용 작성</summary>
+  <summary> internal 인터럽트인 fault, trap, abort의 설명, 그리고 각 실행 방식의 차이를 설명하세요. </summary>
+fault는 실행 중인 명령에서 문제가 발생하지만 복구가 가능한 예외로, 처리 후 해당 명령어를 다시 실행합니다. 대표 예시는 page fault입니다.
 
-- 답변: 여기에 답변 내용을 정리합니다.
+trap은 의도적으로 발생시키거나 처리 후 다음 명령어로 넘어가는 예외로, 대표 예시는 system call입니다.
+
+abort는 심각한 오류로 인해 발생하며, 처리 후 정상적으로 복귀하지 못하는 예외입니다.
+<img width="592" height="264" alt="image" src="https://github.com/user-attachments/assets/087811a9-854d-464d-b3a8-a15c8bc9be0c" />
 
 </details>
 
@@ -89,7 +93,6 @@ https://hoons-dev.tistory.com/95
 예시로는 BIOS, 스마트폰 부트로더 등이 있다.
 
 --답변 용어설명--
-
 BIOS
 Basic Input/Output System의 약자로, PC/노트북의 메인보드에 내장된 펌웨어입니다.
 컴퓨터 전원을 켜면 가장 먼저 실행됨
