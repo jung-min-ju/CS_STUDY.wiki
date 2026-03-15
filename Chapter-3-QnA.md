@@ -89,6 +89,7 @@ https://hoons-dev.tistory.com/95
 예시로는 BIOS, 스마트폰 부트로더 등이 있다.
 
 --답변 용어설명--
+
 BIOS
 Basic Input/Output System의 약자로, PC/노트북의 메인보드에 내장된 펌웨어입니다.
 컴퓨터 전원을 켜면 가장 먼저 실행됨
