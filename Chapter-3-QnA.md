@@ -80,23 +80,98 @@ https://hoons-dev.tistory.com/95
 ### 재완 질문 모음
 
 <details>
-  <summary>질문 내용 작성</summary>
+  <summary>mode bit의 동작 방식에 대해서 기기 제어와 함께 설명해주세요.</summary>
 
-- 답변: 여기에 답변 내용을 정리합니다.
+- 답변: 
+<pre>
+User program
+↓
+system call
+↓
+CPU mode bit 1 → 0
+↓
+Kernel mode
+↓
+커널 코드 실행
+↓
+권한 검사 (permission check)
+↓
+허용 → 카메라 드라이버 → 장치 제어
+거부 → 에러 반환
+</pre>
+시스템 콜을 호출하면 CPU는 user mode에서 kernel mode로 전환되어 mode bit이 1에서 0으로 바뀝니다. 하지만 kernel mode에 진입했다고 해서 바로 장치를 사용할 수 있는 것은 아닙니다. 커널 내부에서 권한 검사와 보안 정책이 적용되고, 그 검사를 통과한 경우에만 카메라 같은 장치에 접근할 수 있습니다.
 
 </details>
 
 <details>
-  <summary>질문 내용 작성</summary>
+  <summary>장치의 권한 검사는 어떻게 이루어 지나요?</summary>
 
-- 답변: 여기에 답변 내용을 정리합니다.
+- 답변: 장치 접근 권한은 단일 방식이 아니라 OS의 여러 보안 메커니즘을 통해 결정된다.
+
+Linux에서는 대부분의 장치를 파일로 표현합니다.
+
+<pre>
+/dev/video0
+/dev/input/event0
+/dev/sda
+
+ls -l /dev/video0
+
+crw-rw---- 1 root video ...
+</pre>
+
+사용자가 video 그룹이면 접근 가능
+
+Android / iOS 같은 시스템에서는 앱 권한 시스템이 추가됩니다.
+
+<pre>
+Program
+↓
+Camera API
+↓
+Permission check
+↓
+User approval
+↓
+Camera access
+</pre>
+
+윈도우
+
+<pre>
+Program
+↓
+Camera API (Media Foundation / WinRT API)
+↓
+System Call
+↓
+Kernel Mode
+↓
+Privacy Permission Check (OS 설정)
+↓
+Access Token + Security Descriptor 검사
+↓
+Camera Driver
+↓
+Camera Hardware Access
+</pre>
 
 </details>
 
 <details>
-  <summary>질문 내용 작성</summary>
+  <summary>공간 지역성은 배열의 모든 값을 다 캐싱해두는건가요?</summary>
 
-- 답변: 여기에 답변 내용을 정리합니다.
+- 답변: CPU 캐시는 메모리를 캐시 라인(cache line)이라는 일정 크기의 블록 단위로 가져옵니다.
+예를 들어 어떤 배열의 한 원소를 읽으면 그 원소만 가져오는 것이 아니라 그 주변에 있는 연속된 메모리 영역을 함께 캐시에 로드합니다.
+
+그래서 배열을 순차적으로 접근할 경우 이미 같은 캐시 라인에 들어와 있는 데이터가 많기 때문에 추가적인 메모리 접근 없이 빠르게 읽을 수 있습니다.
+이처럼 접근한 데이터 주변의 메모리를 함께 가져오는 특성을 공간 지역성(spatial locality)이라고 합니다.
+
+다만 캐시 크기는 제한되어 있기 때문에 배열 전체가 아니라 필요한 블록 단위로만 캐시에 올라갑니다.
+
+CPU는 메모리를 **주소 기준 거리**가 아니라 **캐시 라인 크기 기준**으로 가져옵니다.
+대부분의 현대 CPU에서 **cache line 크기는 약 64 bytes**입니다.
+즉 CPU가 어떤 메모리 주소를 읽으면 **그 주소가 포함된 64 bytes 범위 전체가 캐시에 로드됩니다.**
 
 </details>
 
