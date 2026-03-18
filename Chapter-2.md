@@ -52,7 +52,7 @@ ex) 근거리 통신망(LAN)
 
 단점  
 - 스푸핑 발생 가능  
-<img width="1555" height="559" alt="image" src="https://github.com/user-attachments/assets/3d94372c-e16a-4590-a54b-479a3be0bfdf" width="500"/>
+<img src="https://github.com/user-attachments/assets/3d94372c-e16a-4590-a54b-479a3be0bfdf" width="400" style="height:auto;" alt="image" />
 
 
 ---
@@ -76,7 +76,7 @@ ex) IP/MAC 주소 스푸핑
 단점  
 - 중앙 장치 장애 시 전체 네트워크 중단  
 - 설치 비용 높음  
-<img width="1264" height="853" alt="image" src="https://github.com/user-attachments/assets/16b77647-9b2d-410b-a54b-d3007a624aa6" />
+<img src="https://github.com/user-attachments/assets/16b77647-9b2d-410b-a54b-d3007a624aa6" width="400" style="height:auto;" alt="image" />
 
 
 ---
@@ -93,7 +93,7 @@ ex) IP/MAC 주소 스푸핑
 - 네트워크 구성 변경 어려움  
 - 회선 에러 시 전체 네트워크 영향 큼  
 
-<img width="1119" height="864" alt="image" src="https://github.com/user-attachments/assets/a05483d2-a6f9-443a-b13d-af23e8b41ff9" />
+<img src="https://github.com/user-attachments/assets/a05483d2-a6f9-443a-b13d-af23e8b41ff9" width="400" style="height:auto;" alt="image" />
 
 ---
 
@@ -117,7 +117,7 @@ ex) IP/MAC 주소 스푸핑
 - 토폴로지는 병목 위치 파악 기준  
 - 구조에 따라 트래픽 집중 지점 발생  
 - 구조 개선으로 병목 완화 가능  
-<img width="1124" height="837" alt="image" src="https://github.com/user-attachments/assets/f21e663f-3c1f-404d-a37c-d7f572217539" />
+<img src="https://github.com/user-attachments/assets/f21e663f-3c1f-404d-a37c-d7f572217539" width="400" style="height:auto;" alt="image" />
 
 ---
 
