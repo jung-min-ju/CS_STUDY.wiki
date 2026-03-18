@@ -107,7 +107,7 @@ ex) IP/MAC 주소 스푸핑
 단점  
 - 노드 추가/구성 복잡  
 - 구축 및 운영 비용 높음  
-
+<img src="https://github.com/user-attachments/assets/f21e663f-3c1f-404d-a37c-d7f572217539" width="400" style="height:auto;" alt="image" />
 ---
 
 병목 현상  
@@ -117,7 +117,6 @@ ex) IP/MAC 주소 스푸핑
 - 토폴로지는 병목 위치 파악 기준  
 - 구조에 따라 트래픽 집중 지점 발생  
 - 구조 개선으로 병목 완화 가능  
-<img src="https://github.com/user-attachments/assets/f21e663f-3c1f-404d-a37c-d7f572217539" width="400" style="height:auto;" alt="image" />
 
 ---
 
