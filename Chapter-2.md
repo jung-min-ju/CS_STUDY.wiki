@@ -35,7 +35,7 @@
 
 단점  
 - 특정 노드에 트래픽 집중 시 하위 노드 성능 저하 및 장애 발생 가능  
-<img width="1302" height="577" alt="image" src="https://github.com/user-attachments/assets/dcd290f0-7926-4e0d-919d-acfbb0caf836" width="500"/>
+<img width="1302" height="577" alt="image" src="https://github.com/user-attachments/assets/dcd290f0-7926-4e0d-919d-acfbb0caf836" width="100"/>
 
 
 ---
