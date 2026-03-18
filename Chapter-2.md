@@ -35,7 +35,7 @@
 
 단점  
 - 특정 노드에 트래픽 집중 시 하위 노드 성능 저하 및 장애 발생 가능  
-<img width="1302" height="577" alt="image" src="https://github.com/user-attachments/assets/dcd290f0-7926-4e0d-919d-acfbb0caf836" />
+<img width="1302" height="577" alt="image" src="https://github.com/user-attachments/assets/dcd290f0-7926-4e0d-919d-acfbb0caf836" width="500"/>
 
 
 ---
@@ -52,7 +52,7 @@ ex) 근거리 통신망(LAN)
 
 단점  
 - 스푸핑 발생 가능  
-<img width="1555" height="559" alt="image" src="https://github.com/user-attachments/assets/3d94372c-e16a-4590-a54b-479a3be0bfdf" />
+<img width="1555" height="559" alt="image" src="https://github.com/user-attachments/assets/3d94372c-e16a-4590-a54b-479a3be0bfdf" width="500"/>
 
 
 ---
@@ -153,6 +153,7 @@ tracert
 ex)  
 웹 – HTTP  
 유선 LAN – IEEE 802.3  
+
 ---
 # 질문 및 답변
 
