@@ -174,7 +174,7 @@ JWT 토큰이 탈취되었을 경우 어떻게 대처해야 하나요?
 <details>
   <summary>OSI 7 Layer의 각 계층에 대해 설명해주세요. (예비 3)</summary>
 
-- 답변:
+- 답변: <br>
 7계층 (Application Layer, 응용계층) : 최종 목적지로 응용 프로그램과 연관해 서비스를 수행하는 계층입니다. HTTP, FTP, DNS등이 7계층에 속합니다. <br>
 6계층 (Presentation Layer, 표현계층) : 데이터 압축 혹은 변환이 이뤄지는 계층으로, 데이터의 형식을 정의합니다. JPEG, MPEG등이 6계층에 속합니다.<br>
 5계층 (Session Layer, 세션계층) : 데이터가 통신하기 위한 논리적 연결을 담당하는 계층으로, 세션을 생성해 통신합니다. API나 Socket이 5계층에 속합니다.<br>
