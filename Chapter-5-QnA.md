@@ -38,7 +38,7 @@ https://hoons-dev.tistory.com/91
 </details>
 
 <details>
-  <summary>해시 테이블이 빠른 이유와 충돌 해결 방법은 무엇인가요?</summary>
+  <summary>2.해시 테이블이 빠른 이유와 충돌 해결 방법은 무엇인가요?</summary>
 
 - 답변: 해시 테이블은 key를 해시 함수에 넣어 배열의 인덱스로 변환하기 때문에 평균적으로 삽입, 삭제, 탐색이 O(1)입니다.
 하지만 서로 다른 key가 같은 인덱스를 가리키는 해시 충돌이 발생할 수 있습니다.
@@ -47,7 +47,7 @@ https://hoons-dev.tistory.com/91
 </details>
 
 <details>
-  <summary>트리(Tree)와 이진 탐색 트리(BST)의 차이는 무엇인가요?</summary>
+  <summary>3. 트리(Tree)와 이진 탐색 트리(BST)의 차이는 무엇인가요?</summary>
 
 - 답변: 트리는 데이터를 계층적으로 저장하는 비선형 자료구조입니다.
 이진 탐색 트리(BST)는 트리의 한 종류로, 왼쪽은 작은 값, 오른쪽은 큰 값을 저장하는 규칙이 있습니다.
