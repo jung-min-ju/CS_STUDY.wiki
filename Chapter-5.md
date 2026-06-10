@@ -1,6 +1,6 @@
 # 자료구조
 
-발표자 : 정태형
+발표자 : 정태형 <br/>
 발표자료 : [5장 - 자료구조.pdf](https://www.kljj.cloud/uploads/data_structures%20(2).pdf)
 
 ---
